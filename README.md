@@ -1,46 +1,66 @@
 <div align="center">
 
-# Kaiky
+<img src="assets/portfolio-banner.svg" alt="Portfólio de Kaiky Ono — desenvolvimento, IA e Android" width="100%">
 
-**Programadora · Estudante de cibersegurança**
-
-Kotlin · Android · JavaScript · Python · Linux · Kali Linux · Git · Vercel
-
-[GitHub](https://github.com/NullSpecterK) · [Projeto Minha Contas](https://github.com/NullSpecterK/minhas-contas)
+[![Portfólio](https://img.shields.io/badge/ABRIR-PORTF%C3%93LIO-176B59?style=for-the-badge&logo=vercel&logoColor=white)](https://kaikysec.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GITHUB-NullSpecterK-202832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullSpecterK)
+[![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JAVASCRIPT-D7B927?style=for-the-badge&logo=javascript&logoColor=111111)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Kotlin](https://img.shields.io/badge/KOTLIN-7653C9?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 
 </div>
 
 ## Sobre
 
-Desenvolvo projetos práticos para aprender programação e construir soluções úteis. Meu foco atual é Kotlin e Android, junto com JavaScript, Python e fundamentos de segurança da informação.
+Sou Kaiky Ono, desenvolvedor em formação e estagiário em Análise e Desenvolvimento de Sistemas na Kerocont Contabilidade, em Sorocaba (SP). Neste portfólio reúno projetos de estudo em desenvolvimento Android, aplicações web, Python e inteligência artificial.
 
-## Em estudo
+Concluí o curso de IA Generativa do SENAI-SP. Procuro evoluir construindo projetos, registrando decisões e aprendendo com cada etapa.
 
-- Desenvolvimento Android
-- Cibersegurança e segurança da informação
-- Linux, redes e segurança de aplicações
+```yaml
+foco: Python · JavaScript · IA · Android
+ferramentas: Kotlin · Linux · Git · Vercel · Supabase
+em_estudo: Desenvolvimento Android · Cibersegurança · Segurança da informação
+portfólio: https://kaikysec.vercel.app/
+```
 
-## Projetos em destaque
+## Projeto principal
 
-| Projeto | Descrição | Tecnologias |
+### Minha Contas
+
+Aplicativo Android de finanças pessoais, com interface WebView e dados locais de demonstração.
+
+[![Abrir demonstração](https://img.shields.io/badge/ABRIR-DEMONSTRA%C3%87%C3%83O-8B496D?style=for-the-badge&logo=vercel&logoColor=white)](https://minhas-contas-zeta.vercel.app/)
+[![Código-fonte](https://img.shields.io/badge/C%C3%93DIGO-FONTE-202832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullSpecterK/minhas-contas)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=111111)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
+
+## Outros projetos
+
+| Projeto | Resumo | Stack |
 |---|---|---|
-| [Minha Contas](https://github.com/NullSpecterK/minhas-contas) | Aplicativo de finanças pessoais com interface WebView Android. | Kotlin, Android |
-| [Trilha de Cibersegurança](https://github.com/NullSpecterK/cybersecurity-learning-path) | Material web para organizar estudos de Web Pentest e AppSec em laboratórios autorizados. | HTML, CSS, JavaScript |
-| [Bazar da Sônia](https://github.com/NullSpecterK/bazar-sonia-website) | Catálogo web de produtos. | HTML, CSS, JavaScript, Firebase |
-| [Assistente de manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | Protótipo para consultar documentos PDF com recuperação de contexto. | Python, Streamlit, FAISS |
-| [Assistente PTX-FD3000](https://github.com/NullSpecterK/ptx-fd3000-manual-assistant) | Protótipo RAG para perguntas sobre manual técnico. | Python, Streamlit, FAISS |
-| [Bot Supervisor de TI](https://github.com/NullSpecterK/azure-ai-foundry-lab) | Protótipo para organizar solicitações de suporte. | Python, Streamlit, Azure AI Foundry |
+| [Trilha de Cibersegurança](https://github.com/NullSpecterK/cybersecurity-learning-path) | Aplicação web para estruturar estudos e registrar progresso local. | HTML · CSS · JavaScript |
+| [Bot Supervisor de TI](https://github.com/NullSpecterK/azure-ai-foundry-lab) | Protótipo para organizar relatos e apoiar a triagem de solicitações de suporte. | Python · Streamlit · IA |
+| [Assistente de Manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | Protótipo de perguntas e respostas com recuperação de trechos de documentos. | Python · FAISS · NVIDIA NIM |
+| [Jarvis IA](https://github.com/NullSpecterK/jarvis-ai-assistant) | Experimento de assistente com automação local de desktop. | Python · Agno · PyAutoGUI |
 
-## Tecnologias presentes nos repositórios
+Mais projetos e exercícios estão disponíveis na [página do GitHub](https://github.com/NullSpecterK?tab=repositories).
 
-Kotlin · Android · JavaScript · HTML · CSS · Python · Linux · Git · Vercel · Supabase
+## Tecnologias
 
-Os repositórios demonstram estudos e protótipos em diferentes estágios; as tecnologias listadas não representam uma escala de proficiência.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=111111)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111111)
 
 ## Contato
 
+- [Portfólio](https://kaikysec.vercel.app/)
 - [GitHub](https://github.com/NullSpecterK)
 
-## Uso responsável
-
-Estudos de segurança são realizados em laboratórios e sistemas autorizados. Não realizo testes em alvos de terceiros.
+<sub>As experiências de segurança são estudos em laboratórios próprios ou ambientes autorizados.</sub>
