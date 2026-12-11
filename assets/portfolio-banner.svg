@@ -2,7 +2,7 @@
   <title id="title">Portfólio de Kaiky Ono</title><desc id="desc">Banner escuro de desenvolvedor em formação com acentos verdes e azuis.</desc>
   <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1115"/><stop offset="1" stop-color="#0A211A"/></linearGradient><linearGradient id="accent"><stop stop-color="#61E6A8"/><stop offset="1" stop-color="#579DF5"/></linearGradient></defs>
   <rect width="1200" height="240" rx="18" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="238" rx="17" fill="none" stroke="#315146"/>
-  <text x="60" y="72" fill="#61E6A8" font-family="Consolas,monospace" font-size="16">PORTFOLIO · SOFTWARE · AI</text><text x="58" y="130" fill="#F2F7F5" font-family="Arial,sans-serif" font-weight="700" font-size="44">Kaiky Ono</text><text x="60" y="165" fill="#BED0CA" font-family="Arial,sans-serif" font-size="19">Desenvolvedor em formação · Python · JavaScript · Android</text>
+  <text x="60" y="72" fill="#61E6A8" font-family="Consolas,monospace" font-size="16">PORTFOLIO · CYBERSECURITY · SOFTWARE</text><text x="58" y="130" fill="#F2F7F5" font-family="Arial,sans-serif" font-weight="700" font-size="44">Kaiky Ono</text><text x="60" y="165" fill="#BED0CA" font-family="Arial,sans-serif" font-size="19">Desenvolvedor em formação · Cibersegurança · Python · Full-stack</text>
   <g transform="translate(960 58)" fill="none" stroke="url(#accent)" stroke-width="5"><path d="M47 13L10 65l37 52m59-104 37 52-37 52M91 5L67 125" stroke-linecap="round" stroke-linejoin="round"/></g>
   <path d="M60 210h1080" stroke="url(#accent)" stroke-width="3"/>
 </svg>

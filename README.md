@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio-banner.svg" alt="Portfólio de Kaiky Ono — desenvolvimento, IA e Android" width="100%">
+<img src="assets/portfolio-banner.svg" alt="Portfólio de Kaiky Ono — cibersegurança, Python e desenvolvimento full-stack" width="100%">
 
 [![Portfólio](https://img.shields.io/badge/ABRIR-PORTF%C3%93LIO-176B59?style=for-the-badge&logo=vercel&logoColor=white)](https://kaikysec.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GITHUB-NullSpecterK-202832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullSpecterK)
@@ -12,14 +12,15 @@
 
 ## Sobre
 
-Sou Kaiky Ono, desenvolvedor em formação e estagiário em Análise e Desenvolvimento de Sistemas na Kerocont Contabilidade, em Sorocaba (SP). Neste portfólio reúno projetos de estudo em desenvolvimento Android, aplicações web, Python e inteligência artificial.
+Sou Kaiky Ono, desenvolvedor em formação e estagiário em Análise e Desenvolvimento de Sistemas na Kerocont Contabilidade, em Sorocaba (SP). Meu foco é cibersegurança, Python e desenvolvimento full-stack. Este portfólio reúne projetos de software, incluindo o Minha Contas, desenvolvido para Android.
 
 Concluí o curso de IA Generativa do SENAI-SP. Procuro evoluir construindo projetos, registrando decisões e aprendendo com cada etapa.
 
 ```yaml
-foco: Python · JavaScript · IA · Android
+foco: Cibersegurança · Python · Desenvolvimento full-stack
 ferramentas: Kotlin · Linux · Git · Vercel · Supabase
-em_estudo: Desenvolvimento Android · Cibersegurança · Segurança da informação
+em_estudo: Cibersegurança · Segurança da informação · Python · Desenvolvimento web full-stack
+objetivo_profissional: Segurança ofensiva ética · Pentest · DevOps
 portfólio: https://kaikysec.vercel.app/
 ```
 
