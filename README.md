@@ -38,12 +38,15 @@ Aplicativo Android de finanças pessoais, com interface WebView e dados locais d
 
 ## Outros projetos
 
-| Projeto | Resumo | Stack |
-|---|---|---|
-| [Trilha de Cibersegurança](https://github.com/NullSpecterK/cybersecurity-learning-path) | Aplicação web para estruturar estudos e registrar progresso local. | HTML · CSS · JavaScript |
-| [Bot Supervisor de TI](https://github.com/NullSpecterK/azure-ai-foundry-lab) | Protótipo para organizar relatos e apoiar a triagem de solicitações de suporte. | Python · Streamlit · IA |
-| [Assistente de Manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | Protótipo de perguntas e respostas com recuperação de trechos de documentos. | Python · FAISS · NVIDIA NIM |
-| [Jarvis IA](https://github.com/NullSpecterK/jarvis-ai-assistant) | Experimento de assistente com automação local de desktop. | Python · Agno · PyAutoGUI |
+| Projeto | Repositório | Demonstração | Stack |
+|---|---|---|---|
+| **Minha Contas** | [Código](https://github.com/NullSpecterK/minhas-contas) | [minhas-contas-zeta.vercel.app](https://minhas-contas-zeta.vercel.app/) | Kotlin · Android · JavaScript |
+| Trilha de Cibersegurança | [Código (privado)](https://github.com/NullSpecterK/cybersecurity-learning-path) | [kaikysec.vercel.app/trilha.html](https://kaikysec.vercel.app/trilha.html) | HTML · CSS · JavaScript |
+| Bot Supervisor de TI | [Código](https://github.com/NullSpecterK/azure-ai-foundry-lab) | [bot-supervisor-ti.vercel.app](https://bot-supervisor-ti.vercel.app/) | Python · Streamlit · IA |
+| Assistente de Manuais em PDF | [Código](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | [assistente-manuais-pdf.vercel.app](https://assistente-manuais-pdf.vercel.app/) | Python · FAISS · NVIDIA NIM |
+| Jarvis IA | [Código](https://github.com/NullSpecterK/jarvis-ai-assistant) | [jarvis-ia-delta.vercel.app](https://jarvis-ia-delta.vercel.app/) | Python · Agno · PyAutoGUI |
+| Bazar da Sônia | [Código](https://github.com/NullSpecterK/bazar-sonia-website) | [bazarsonia.netlify.app](https://bazarsonia.netlify.app/) | HTML · CSS · JavaScript · Firebase |
+| AURA Parfum | [Código](https://github.com/NullSpecterK/aura-perfume-store) | [auraparfum.netlify.app](https://auraparfum.netlify.app/) | Vite · TypeScript · Supabase |
 
 Mais projetos e exercícios estão disponíveis na [página do GitHub](https://github.com/NullSpecterK?tab=repositories).
 
