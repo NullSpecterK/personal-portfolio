@@ -1,67 +1,46 @@
 <div align="center">
 
-# Kaiky Yoshio Ono Marins
+# Adriana Eiko Ono
 
-### Desenvolvimento web · Python · Inteligência artificial aplicada
+**Programadora · Estudante de cibersegurança**
 
-Construo projetos práticos, documento o que aprendo e evoluo a cada implementação.
+Kotlin · Android · JavaScript · Python · Linux · Kali Linux · Git · Vercel
 
-[🌐 Portfólio](https://kaikysec.vercel.app) · [💻 GitHub](https://github.com/kaiky1312200923213)
+[GitHub](https://github.com/NullSpecterK) · [Projeto Minha Contas](https://github.com/NullSpecterK/minhas-contas)
 
 </div>
-
----
 
 ## Sobre
 
-Sou Kaiky Yoshio Ono Marins. Tenho desenvolvido projetos que conectam programação a necessidades práticas: organizar informações, facilitar consultas, automatizar tarefas e criar experiências web.
+Desenvolvo projetos práticos para aprender programação e construir soluções úteis. Meu foco atual é Kotlin e Android, junto com JavaScript, Python e fundamentos de segurança da informação.
 
-Minha prática inclui aplicações com Python e Streamlit, integração com modelos de inteligência artificial, recuperação de informações em documentos e desenvolvimento de interfaces com JavaScript e TypeScript. Também mantenho uma trilha de estudos em cibersegurança.
+## Em estudo
 
-Busco uma oportunidade para aprender com uma equipe, contribuir com projetos reais e continuar evoluindo na área de tecnologia.
+- Desenvolvimento Android
+- Cibersegurança e segurança da informação
+- Linux, redes e segurança de aplicações
 
 ## Projetos em destaque
 
-| Projeto | O que apresenta | Tecnologias | Situação |
-|---|---|---|---|
-| [Bazar da Sônia — Catálogo online](https://bazarsonia.netlify.app/) | Catálogo público de produtos com painel administrativo separado. | HTML, CSS, JavaScript, Firebase / Firestore | Publicado |
-| [Assistente de manuais em PDF](https://github.com/kaiky1312200923213/ChatBot-Nvidia) | Protótipo que recupera trechos de um manual para contextualizar respostas a perguntas. | Python, Streamlit, LangChain, FAISS, NVIDIA NIM | Protótipo funcional |
-| [Bot Supervisor de TI](https://github.com/kaiky1312200923213/sabado-ai-901-senai) | Assistente de triagem de solicitações de suporte, organizando informações como prioridade e departamento. | Python, Streamlit, Pandas, IA | Projeto de estudo |
-| [AURA Parfum](https://auraparfum.netlify.app/) | Projeto de loja virtual com integração ao Supabase. | Vite, TypeScript, Tailwind CSS, Supabase | Em desenvolvimento |
-| [Trilha de Cibersegurança](https://kaikysec.vercel.app/trilha.html) | Aplicação para organizar estudos por fases e acompanhar o progresso. | HTML, CSS, JavaScript | Publicado |
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Minha Contas](https://github.com/NullSpecterK/minhas-contas) | Aplicativo de finanças pessoais com interface WebView Android. | Kotlin, Android |
+| [Trilha de Cibersegurança](https://github.com/NullSpecterK/cybersecurity-learning-path) | Material web para organizar estudos de Web Pentest e AppSec em laboratórios autorizados. | HTML, CSS, JavaScript |
+| [Bazar da Sônia](https://github.com/NullSpecterK/bazar-sonia-website) | Catálogo web de produtos. | HTML, CSS, JavaScript, Firebase |
+| [Assistente de manuais em PDF](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | Protótipo para consultar documentos PDF com recuperação de contexto. | Python, Streamlit, FAISS |
+| [Assistente PTX-FD3000](https://github.com/NullSpecterK/ptx-fd3000-manual-assistant) | Protótipo RAG para perguntas sobre manual técnico. | Python, Streamlit, FAISS |
+| [Bot Supervisor de TI](https://github.com/NullSpecterK/azure-ai-foundry-lab) | Protótipo para organizar solicitações de suporte. | Python, Streamlit, Azure AI Foundry |
 
-A lista detalhada está em [`PROJETOS.md`](PROJETOS.md).
+## Tecnologias presentes nos repositórios
 
-## Tecnologias presentes nos projetos
+Kotlin · Android · JavaScript · HTML · CSS · Python · Linux · Git · Vercel · Supabase
 
-**Linguagens e interface**  
-Python · JavaScript · TypeScript · HTML · CSS
+Os repositórios demonstram estudos e protótipos em diferentes estágios; as tecnologias listadas não representam uma escala de proficiência.
 
-**IA e recuperação de informação**  
-Streamlit · LangChain · Agno · FAISS · NVIDIA NIM
+## Contato
 
-**Dados e serviços**  
-SQLite · Supabase · Firebase / Firestore · Pandas
+- [GitHub](https://github.com/NullSpecterK)
 
-**Ferramentas e publicação**  
-Git · GitHub · Vite · Tailwind CSS · Netlify · Vercel · Linux
+## Uso responsável
 
-> As tecnologias acima são as que aparecem nos projetos apresentados. Esta lista não representa uma escala de proficiência.
-
-## Objetivo profissional
-
-Procuro uma oportunidade de estágio ou nível júnior em tecnologia na qual eu possa aprender com uma equipe, colaborar no desenvolvimento de soluções e ampliar minha experiência prática.
-
-## Links
-
-- **Portfólio:** https://kaikysec.vercel.app
-- **GitHub:** https://github.com/kaiky1312200923213
-- **Trilha de Cibersegurança:** https://kaikysec.vercel.app/trilha.html
-
----
-
-<div align="center">
-
-*Aprender construindo. Testar, documentar e melhorar a cada projeto.*
-
-</div>
+Estudos de segurança são realizados em laboratórios e sistemas autorizados. Não realizo testes em alvos de terceiros.

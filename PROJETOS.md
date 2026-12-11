@@ -1,64 +1,26 @@
-# Projetos e experimentos
+# Projetos e estudos
 
-Este documento reúne os projetos apresentados no portfólio, com uma descrição breve e links para demonstrações ou repositórios.
+Esta lista resume projetos existentes nos repositórios da conta. Os links apontam para o código-fonte; o estado e as instruções estão nos READMEs de cada projeto.
 
-## Projetos em destaque
-
-### 1. Bazar da Sônia — Catálogo online
-
-Catálogo público de produtos com uma área administrativa separada para gerenciar o conteúdo.
-
-- **Tecnologias:** HTML, CSS, JavaScript e Cloud Firestore.
-- **Situação:** publicado.
-- **Demonstração:** https://bazarsonia.netlify.app/
-- **Código:** https://github.com/kaiky1312200923213/Bazar-Sonia
-
-### 2. Assistente de manuais em PDF
-
-Protótipo para fazer perguntas sobre um manual em PDF. O conteúdo é extraído, dividido em trechos, indexado e recuperado para contextualizar as respostas do modelo.
-
-- **Tecnologias:** Python, Streamlit, LangChain, FAISS e NVIDIA NIM.
-- **Situação:** protótipo funcional.
-- **Código e instruções:** https://github.com/kaiky1312200923213/ChatBot-Nvidia
-
-### 3. Bot Supervisor de TI
-
-Assistente de triagem de solicitações de suporte. Recebe a descrição do problema e organiza informações como prioridade e departamento para apoiar o fluxo de chamados.
-
-- **Tecnologias:** Python, Streamlit, Pandas e IA.
-- **Situação:** projeto de estudo.
-- **Código e instruções:** https://github.com/kaiky1312200923213/sabado-ai-901-senai
-
-### 4. AURA Parfum — Loja virtual
-
-Projeto de e-commerce com interface web e integração com Supabase.
-
-- **Tecnologias:** Vite, TypeScript, Tailwind CSS e Supabase.
-- **Situação:** em desenvolvimento.
-- **Demonstração:** https://auraparfum.netlify.app/
-- **Código:** https://github.com/kaiky1312200923213/aura-parfum-shop
-
-### 5. Trilha de Cibersegurança
-
-Aplicação para organizar uma jornada de estudos por áreas, acompanhar o progresso e permitir backup e restauração dos dados.
-
-- **Tecnologias:** HTML, CSS e JavaScript.
-- **Situação:** publicada.
-- **Aplicação:** https://kaikysec.vercel.app/trilha.html
-- **Código:** https://github.com/kaiky1312200923213/trilha-ciberseguranca.
-
-## Outros estudos e experimentos
+## Em destaque
 
 | Projeto | Descrição | Repositório |
 |---|---|---|
-| AURA IA | Chat em Python com Streamlit e histórico em SQLite. | https://github.com/kaiky1312200923213/AURA-IA |
-| AgentLang | Agente com LangGraph para consultar dados SQLite. | https://github.com/kaiky1312200923213/AgentLang |
-| AgentChinook | Experimento de agente e consultas sobre o banco Chinook. | https://github.com/kaiky1312200923213/AgentChinook |
-| Jarvis IA | Demonstração de automação desktop com PyAutoGUI. | https://github.com/kaiky1312200923213/Jarvis-IA- |
-| Jogo Entregador | Protótipo de jogo usando HTML Canvas. | https://github.com/kaiky1312200923213/Jogo-entregador |
-| Projetos com Python | Exercícios e experimentos de programação. | https://github.com/kaiky1312200923213/Projetos-com-python |
-| Assistente PTX-FD3000 | Protótipo RAG para consultar um manual técnico. | https://github.com/kaiky1312200923213/Inversor-de-Frequ-ncia-PTX-FD3000-Com-IA-aplicada |
+| Minha Contas | Aplicativo Android de finanças pessoais com Kotlin e WebView. | [minhas-contas](https://github.com/NullSpecterK/minhas-contas) |
+| Trilha de Cibersegurança | Material web de estudos em Web Pentest e AppSec. | [cybersecurity-learning-path](https://github.com/NullSpecterK/cybersecurity-learning-path) |
+| Bazar da Sônia | Catálogo web de produtos. | [bazar-sonia-website](https://github.com/NullSpecterK/bazar-sonia-website) |
+| Assistente de manuais em PDF | Protótipo para consultar documentos com recuperação de contexto. | [pdf-manual-rag-assistant](https://github.com/NullSpecterK/pdf-manual-rag-assistant) |
+| Assistente PTX-FD3000 | Protótipo RAG para perguntas sobre manual técnico. | [ptx-fd3000-manual-assistant](https://github.com/NullSpecterK/ptx-fd3000-manual-assistant) |
+| Bot Supervisor de TI | Protótipo para organizar solicitações de suporte. | [azure-ai-foundry-lab](https://github.com/NullSpecterK/azure-ai-foundry-lab) |
 
-## Observação
+## Outros repositórios
 
-As descrições refletem o escopo apresentado no portfólio e nos repositórios. Os estados dos projetos são indicados individualmente; nem todos estão em produção.
+- [AURA IA](https://github.com/NullSpecterK/aura-ai)
+- [Agente SQL LangGraph](https://github.com/NullSpecterK/langgraph-sql-agent)
+- [Agente Chinook](https://github.com/NullSpecterK/chinook-agent)
+- [Jarvis AI Assistant](https://github.com/NullSpecterK/jarvis-ai-assistant)
+- [Courier Delivery Game](https://github.com/NullSpecterK/courier-delivery-game)
+- [Moto Delivery Game](https://github.com/NullSpecterK/moto-delivery-game)
+- [Aura Perfume Store](https://github.com/NullSpecterK/aura-perfume-store)
+
+Os projetos estão em diferentes estágios de desenvolvimento. Consulte cada README para tecnologias, execução e limitações.
