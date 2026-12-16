@@ -12,7 +12,7 @@
 
 ## Sobre
 
-Sou Kaiky Yoshio e sou desenvolvedor em formação em Sorocaba (SP). Meu foco é cibersegurança, Python e desenvolvimento full-stack. Este portfólio reúne projetos de software, incluindo o Minha Contas, desenvolvido para Android.
+Sou Kaiky Yoshio e sou desenvolvedor em formação em Sorocaba (SP). Meu foco é cibersegurança, Python e desenvolvimento full-stack. Este portfólio reúne projetos de software, incluindo o app Minhas Contas, desenvolvido para Android.
 
 Concluí o curso de IA Generativa do SENAI-SP. Procuro evoluir construindo projetos, registrando decisões e aprendendo com cada etapa.
 
@@ -26,7 +26,7 @@ portfólio: https://kaikysec.vercel.app/
 
 ## Projeto principal
 
-### Minha Contas
+### Minhas Contas
 
 Aplicativo Android de finanças pessoais, com interface WebView e dados locais de demonstração.
 
@@ -41,7 +41,7 @@ Aplicativo Android de finanças pessoais, com interface WebView e dados locais d
 
 | Projeto | Repositório | Demonstração | Stack |
 |---|---|---|---|
-| **Minha Contas** | [Código](https://github.com/NullSpecterK/minhas-contas) | [minhas-contas-zeta.vercel.app](https://minhas-contas-zeta.vercel.app/) | Kotlin · Android · JavaScript |
+| **Minhas Contas** | [Código](https://github.com/NullSpecterK/minhas-contas) | [minhas-contas-zeta.vercel.app](https://minhas-contas-zeta.vercel.app/) | Kotlin · Android · JavaScript |
 | Trilha de Cibersegurança | Repositório privado | [kaikysec.vercel.app/trilha.html](https://kaikysec.vercel.app/trilha.html) | HTML · CSS · JavaScript |
 | Bot Supervisor de TI | [Código](https://github.com/NullSpecterK/azure-ai-foundry-lab) | [bot-supervisor-ti.vercel.app](https://bot-supervisor-ti.vercel.app/) | Python · Streamlit · IA |
 | Assistente de Manuais em PDF | [Código](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | [assistente-manuais-pdf.vercel.app](https://assistente-manuais-pdf.vercel.app/) | Python · FAISS · NVIDIA NIM |
