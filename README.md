@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio-banner.svg" alt="Portfólio de Kaiky Ono — cibersegurança, Python e desenvolvimento full-stack" width="100%">
+<img src="assets/portfolio-banner.svg" alt="Portfólio de Kaiky Yoshio — cibersegurança, Python e desenvolvimento full-stack" width="100%">
 
 [![Portfólio](https://img.shields.io/badge/ABRIR-PORTF%C3%93LIO-176B59?style=for-the-badge&logo=vercel&logoColor=white)](https://kaikysec.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GITHUB-NullSpecterK-202832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullSpecterK)
@@ -12,7 +12,7 @@
 
 ## Sobre
 
-Sou Kaiky Ono, desenvolvedor em formação e estagiário em Análise e Desenvolvimento de Sistemas na Kerocont Contabilidade, em Sorocaba (SP). Meu foco é cibersegurança, Python e desenvolvimento full-stack. Este portfólio reúne projetos de software, incluindo o Minha Contas, desenvolvido para Android.
+Sou Kaiky Yoshio e sou desenvolvedor em formação em Sorocaba (SP). Meu foco é cibersegurança, Python e desenvolvimento full-stack. Este portfólio reúne projetos de software, incluindo o Minha Contas, desenvolvido para Android.
 
 Concluí o curso de IA Generativa do SENAI-SP. Procuro evoluir construindo projetos, registrando decisões e aprendendo com cada etapa.
 
@@ -42,7 +42,7 @@ Aplicativo Android de finanças pessoais, com interface WebView e dados locais d
 | Projeto | Repositório | Demonstração | Stack |
 |---|---|---|---|
 | **Minha Contas** | [Código](https://github.com/NullSpecterK/minhas-contas) | [minhas-contas-zeta.vercel.app](https://minhas-contas-zeta.vercel.app/) | Kotlin · Android · JavaScript |
-| Trilha de Cibersegurança | [Código (privado)](https://github.com/NullSpecterK/cybersecurity-learning-path) | [kaikysec.vercel.app/trilha.html](https://kaikysec.vercel.app/trilha.html) | HTML · CSS · JavaScript |
+| Trilha de Cibersegurança | Repositório privado | [kaikysec.vercel.app/trilha.html](https://kaikysec.vercel.app/trilha.html) | HTML · CSS · JavaScript |
 | Bot Supervisor de TI | [Código](https://github.com/NullSpecterK/azure-ai-foundry-lab) | [bot-supervisor-ti.vercel.app](https://bot-supervisor-ti.vercel.app/) | Python · Streamlit · IA |
 | Assistente de Manuais em PDF | [Código](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | [assistente-manuais-pdf.vercel.app](https://assistente-manuais-pdf.vercel.app/) | Python · FAISS · NVIDIA NIM |
 | Jarvis IA | [Código](https://github.com/NullSpecterK/jarvis-ai-assistant) | [jarvis-ia-delta.vercel.app](https://jarvis-ia-delta.vercel.app/) | Python · Agno · PyAutoGUI |
@@ -66,5 +66,6 @@ Mais projetos e exercícios estão disponíveis na [página do GitHub](https://g
 
 - [Portfólio](https://kaikysec.vercel.app/)
 - [GitHub](https://github.com/NullSpecterK)
+- [LinkedIn de Kaiky Yoshio](https://www.linkedin.com/in/kaiky-13122009-ds)
 
 <sub>As experiências de segurança são estudos em laboratórios próprios ou ambientes autorizados.</sub>
