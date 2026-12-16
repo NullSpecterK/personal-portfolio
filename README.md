@@ -24,7 +24,11 @@ objetivo_profissional: Segurança ofensiva ética · Pentest · DevOps
 portfólio: https://kaikysec.vercel.app/
 ```
 
-## Projeto principal
+## Projeto principal: Trilha de Cibersegurança
+
+[Começar a Trilha KaikySec](https://kaikysec.vercel.app/trilha.html#comece-aqui). Roteiro gratuito em português, com 14 fases para estudar Linux, redes e segurança de aplicações. O site é público; o repositório da Trilha é privado.
+
+## Outros destaques
 
 ### Minhas Contas
 
@@ -41,8 +45,6 @@ Aplicativo Android de finanças pessoais, com interface WebView e dados locais d
 
 | Projeto | Repositório | Demonstração | Stack |
 |---|---|---|---|
-| **Minhas Contas** | [Código](https://github.com/NullSpecterK/minhas-contas) | [minhas-contas-zeta.vercel.app](https://minhas-contas-zeta.vercel.app/) | Kotlin · Android · JavaScript |
-| Trilha de Cibersegurança | Repositório privado | [kaikysec.vercel.app/trilha.html](https://kaikysec.vercel.app/trilha.html) | HTML · CSS · JavaScript |
 | Bot Supervisor de TI | [Código](https://github.com/NullSpecterK/azure-ai-foundry-lab) | [bot-supervisor-ti.vercel.app](https://bot-supervisor-ti.vercel.app/) | Python · Streamlit · IA |
 | Assistente de Manuais em PDF | [Código](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | [assistente-manuais-pdf.vercel.app](https://assistente-manuais-pdf.vercel.app/) | Python · FAISS · NVIDIA NIM |
 | Jarvis IA | [Código](https://github.com/NullSpecterK/jarvis-ai-assistant) | [jarvis-ia-delta.vercel.app](https://jarvis-ia-delta.vercel.app/) | Python · Agno · PyAutoGUI |
@@ -50,6 +52,10 @@ Aplicativo Android de finanças pessoais, com interface WebView e dados locais d
 | AURA Parfum | [Código](https://github.com/NullSpecterK/aura-perfume-store) | [auraparfum.netlify.app](https://auraparfum.netlify.app/) | Vite · TypeScript · Supabase |
 
 Mais projetos e exercícios estão disponíveis na [página do GitHub](https://github.com/NullSpecterK?tab=repositories).
+
+## Como abrir
+
+Este repositório reúne a documentação e os materiais do portfólio; não há aplicativo para compilar aqui. [Abra o portfólio publicado](https://kaikysec.vercel.app/) ou siga as instruções no repositório de cada projeto.
 
 ## Tecnologias
 
