@@ -1,28 +1,19 @@
 <div align="center">
 
-<img src="assets/portfolio-banner.svg" alt="Portfólio de Kaiky Yoshio — cibersegurança, Python e desenvolvimento full-stack" width="100%">
+<img src="assets/portfolio-banner.svg" alt="Portfólio de Kaiky Yoshio — desenvolvimento em formação e segurança de aplicações" width="100%">
 
 [![Portfólio](https://img.shields.io/badge/ABRIR-PORTF%C3%93LIO-176B59?style=for-the-badge&logo=vercel&logoColor=white)](https://kaikysec.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GITHUB-NullSpecterK-202832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullSpecterK)
 [![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JAVASCRIPT-D7B927?style=for-the-badge&logo=javascript&logoColor=111111)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![Kotlin](https://img.shields.io/badge/KOTLIN-7653C9?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 
 </div>
 
 ## Sobre
 
-Sou Kaiky Yoshio e sou desenvolvedor em formação em Sorocaba (SP). Meu foco é cibersegurança, Python e desenvolvimento full-stack. Este portfólio reúne projetos de software, incluindo o app Minhas Contas, desenvolvido para Android.
+Sou Kaiky Yoshio, estudante do técnico em Desenvolvimento de Sistemas em Sorocaba (SP). Este portfólio reúne projetos de software e meus estudos em cibersegurança, com foco em Web Pentest e AppSec.
 
-Concluí o curso de IA Generativa do SENAI-SP. Procuro evoluir construindo projetos, registrando decisões e aprendendo com cada etapa.
-
-```yaml
-foco: Cibersegurança · Python · Desenvolvimento full-stack
-ferramentas: Kotlin · Linux · Git · Vercel · Supabase
-em_estudo: Cibersegurança · Segurança da informação · Python · Desenvolvimento web full-stack
-objetivo_profissional: Segurança ofensiva ética · Pentest · DevOps
-portfólio: https://kaikysec.vercel.app/
-```
+Para mais informações sobre minha formação, cursos e trajetória, [acesse meu LinkedIn](https://www.linkedin.com/in/kaiky-13122009-ds).
 
 ## Projeto principal: Trilha de Cibersegurança
 
@@ -57,16 +48,15 @@ Mais projetos e exercícios estão disponíveis na [página do GitHub](https://g
 
 Este repositório reúne a documentação e os materiais do portfólio; não há aplicativo para compilar aqui. [Abra o portfólio publicado](https://kaikysec.vercel.app/) ou siga as instruções no repositório de cada projeto.
 
-## Tecnologias
+## O que sei e o que estou aprendendo
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=111111)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111111)
+- **Programação:** Python, Java, JavaScript e lógica de programação.
+- **Web:** HTML e CSS em nível básico.
+- **Em aprendizado:** Linux e Git (prática, sem formação formal em Git).
+- **Formação e cursos:** técnico em Desenvolvimento de Sistemas em andamento; IA Generativa, AI 101 (Microsoft) e Inteligência Artificial (Facens).
+- **Foco de estudo:** cibersegurança, Web Pentest e segurança de aplicações (AppSec).
+
+As tecnologias listadas em cada projeto descrevem a implementação, não meu nível de proficiência.
 
 ## Contato
 
