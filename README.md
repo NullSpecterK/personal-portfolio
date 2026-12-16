@@ -39,7 +39,7 @@ Aplicativo Android de finanças pessoais, com interface WebView e dados locais d
 | Bot Supervisor de TI | [Código](https://github.com/NullSpecterK/azure-ai-foundry-lab) | [bot-supervisor-ti.vercel.app](https://bot-supervisor-ti.vercel.app/) | Python · Streamlit · IA |
 | Assistente de Manuais em PDF | [Código](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | [assistente-manuais-pdf.vercel.app](https://assistente-manuais-pdf.vercel.app/) | Python · FAISS · NVIDIA NIM |
 | Jarvis IA | [Código](https://github.com/NullSpecterK/jarvis-ai-assistant) | [jarvis-ia-delta.vercel.app](https://jarvis-ia-delta.vercel.app/) | Python · Agno · PyAutoGUI |
-| Bazar da Sônia | [Código](https://github.com/NullSpecterK/bazar-sonia-website) | [bazarsonia.netlify.app](https://bazarsonia.netlify.app/) | HTML · CSS · JavaScript · Firebase |
+| Bazar da Sônia | [Código](https://github.com/NullSpecterK/bazar-sonia-website) | Sem demonstração publicada | HTML · CSS · JavaScript · Firebase |
 | AURA Parfum | [Código](https://github.com/NullSpecterK/aura-perfume-store) | [auraparfum.netlify.app](https://auraparfum.netlify.app/) | Vite · TypeScript · Supabase |
 
 Mais projetos e exercícios estão disponíveis na [página do GitHub](https://github.com/NullSpecterK?tab=repositories).
