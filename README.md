@@ -40,7 +40,7 @@ Aplicativo Android de finanças pessoais, com interface WebView e dados locais d
 | Assistente de Manuais em PDF | [Código](https://github.com/NullSpecterK/pdf-manual-rag-assistant) | [assistente-manuais-pdf.vercel.app](https://assistente-manuais-pdf.vercel.app/) | Python · FAISS · NVIDIA NIM |
 | Jarvis IA | [Código](https://github.com/NullSpecterK/jarvis-ai-assistant) | [jarvis-ia-delta.vercel.app](https://jarvis-ia-delta.vercel.app/) | Python · Agno · PyAutoGUI |
 | Bazar da Sônia | [Código](https://github.com/NullSpecterK/bazar-sonia-website) | Sem demonstração publicada | HTML · CSS · JavaScript · Firebase |
-| AURA Parfum | [Código](https://github.com/NullSpecterK/aura-perfume-store) | [auraparfum.netlify.app](https://auraparfum.netlify.app/) | Vite · TypeScript · Supabase |
+| AURA Parfum — projeto de loja virtual | Não vinculado | Não vinculada | Vite · TypeScript · Supabase |
 
 Mais projetos e exercícios estão disponíveis na [página do GitHub](https://github.com/NullSpecterK?tab=repositories).
 
